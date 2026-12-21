@@ -39,7 +39,7 @@ def clave_configurada() -> bool:
 
 def _pedir_a_gemini(prompt: str) -> dict:
     clave = os.getenv("GEMINI_API_KEY")
-    modelo = os.getenv("GEMINI_MODELO", "gemini-2.5-flash")
+    modelo = os.getenv("GEMINI_MODELO", "gemini-3.5-flash-lite")
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
     cuerpo = {
         "system_instruction": {"parts": [{"text": INSTRUCCIONES}]},
@@ -59,7 +59,10 @@ def _pedir_a_gemini(prompt: str) -> dict:
     respuesta.raise_for_status()
     datos = respuesta.json()
     texto = datos["candidates"][0]["content"]["parts"][0]["text"]
-    return json.loads(texto)
+    resultado = json.loads(texto)
+    if not isinstance(resultado, dict):
+        raise ValueError("La respuesta de la IA no es un objeto JSON.")
+    return resultado
 
 
 def _evaluar_una_vez(
