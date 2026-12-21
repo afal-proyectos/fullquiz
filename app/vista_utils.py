@@ -7,7 +7,7 @@ class Utilidades:
         pass
 
     def avanzar(self):
-        input("Presione cualquier tecla para seguir [x] ->")
+        input("Presiona cualquier tecla para seguir [x] -> ")
 
     def esperar(self):
         time.sleep(0.5)
@@ -18,7 +18,7 @@ class Utilidades:
             if elec == "1" or elec == "2":
                 return elec
             else:
-                print("Debe elegir una opción válida")
+                print("Debes elegir una opción válida")
 
     def calcular_notas(self, pts: int, total_preguntas: int) -> float:
         puntaje_corte = total_preguntas * 0.6
@@ -41,4 +41,4 @@ class Utilidades:
             if elec == "0" or elec == "1" or elec == "2":
                 return elec
             else:
-                print("Debe elegir una opción válida (0, 1 o 2)")
+                print("Debes elegir una opción válida (0, 1 o 2)")

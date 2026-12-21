@@ -19,22 +19,22 @@ def preguntas_sumativa_04() -> list[dict]:
 pregunta_31 = {
     "p": "En un proyecto de desarrollo de una aplicación con nuevas funcionalidades para un sitio de comercio"
     "\nelectrónico, el equipo Scrum planea en su reunión de Planificación de Sprint cómo se va a hacer el"
-    "\ntrabajo. ¿Cuál de las siguientes opciones debería ser el foco principal a considerar en esta parte del evento?.",
+    "\ntrabajo. ¿Cuál de las siguientes opciones debería ser el foco principal a considerar en esta parte del evento?",
     "a": (
         "\n1 - Definir el trabajo prioritario del backlog."
         "\n2 - Comprender la magnitud del trabajo."
-        "\n3 - Presentar elementos del backlog prioritarios."
+        "\n3 - Presentar los elementos prioritarios del backlog."
         "\n4 - Estimar el esfuerzo necesario para completar las tareas."
     ),
     "r": "4",
-    "m": "La Parte 2 de la Reunión de Planificación de Sprint se centra en cómo se va a realizar el trabajo. El equipo"
+    "m": "La parte 2 de la reunión de planificación de sprint se centra en cómo se va a realizar el trabajo. El equipo"
     "\nde desarrollo trabaja para descomponer los elementos del backlog en tareas más pequeñas, estimar el"
     "\nesfuerzo necesario y comprometerse con un conjunto de trabajo para el sprint.",
 }
 
 pregunta_32 = {
-    "p": "El equipo Scrum que desarrolla una aplicación móvil de reservas de hotel, ha finalizado su reunión de"
-    "\nplanificación de sprint, ¿Cuál es el siguiente paso que le sigue para visualizar el progreso del trabajo?.",
+    "p": "El equipo Scrum que desarrolla una aplicación móvil de reservas de hotel ha finalizado su reunión de"
+    "\nplanificación de sprint, ¿cuál es el siguiente paso para visualizar el progreso del trabajo?",
     "a": (
         "\n1 - Reunión de revisión de sprint."
         "\n2 - Tablero de tareas (Task Board)."
@@ -48,12 +48,12 @@ pregunta_32 = {
 
 pregunta_33 = {
     "p": "¿Qué se espera que haga el equipo de desarrollo al final de la reunión de planificación"
-    "\nde sprint en Scrum?.",
+    "\nde sprint en Scrum?",
     "a": (
         "\n1 - Definir objetivos del sprint."
         "\n2 - Descomponer elementos del backlog en tareas."
         "\n3 - Hacer un compromiso formal de completar las tareas seleccionadas durante el sprint."
-        "\n4 - Presentar elementos del backlog prioritarios."
+        "\n4 - Presentar los elementos prioritarios del backlog."
     ),
     "r": "3",
     "m": "Al final de la reunión, el equipo de desarrollo hace un compromiso formal de completar las tareas"
@@ -62,7 +62,7 @@ pregunta_33 = {
 }
 
 pregunta_34 = {
-    "p": "¿En qué tipo de proyectos resulta beneficioso gestionar con enfoque ágil Scrum?.",
+    "p": "¿En qué tipo de proyectos resulta beneficioso gestionar con un enfoque ágil Scrum?",
     "a": (
         "\n1 - Proyectos pequeños."
         "\n2 - Proyectos medianos."
@@ -70,12 +70,13 @@ pregunta_34 = {
         "\n4 - Proyectos de larga duración."
     ),
     "r": "1",
-    "m": "Este principio destaca la importancia de finalizar tareas antes de comenzar nuevas.",
+    "m": "En proyectos pequeños, Scrum resulta beneficioso porque su enfoque incremental y colaborativo"
+    "\nfacilita la adaptación a los cambios y la entrega de valor en ciclos cortos.",
 }
 
 pregunta_35 = {
-    "p": "¿En cuál de las siguientes opciones es esencial considerar en la gestión de proyectos grandes"
-    "\no de larga duración?.",
+    "p": "¿Cuál de los siguientes aspectos es esencial considerar en la gestión de proyectos grandes"
+    "\no de larga duración?",
     "a": (
         "\n1 - Equipos pequeños y multifuncionales."
         "\n2 - Planificación detallada del proyecto."
@@ -89,7 +90,7 @@ pregunta_35 = {
 }
 
 pregunta_36 = {
-    "p": "¿Cuál de los siguientes corresponde al significado de 'Kanban' en japonés?.",
+    "p": "¿Cuál de las siguientes opciones corresponde al significado de 'Kanban' en japonés?",
     "a": (
         "\n1 - Tarjeta visual."
         "\n2 - Tablero didáctico."
@@ -101,21 +102,21 @@ pregunta_36 = {
 }
 
 pregunta_37 = {
-    "p": "¿Cuál de los siguientes representa el principio principal de Kanban para mejorar la eficiencia?.",
+    "p": "¿Cuál de las siguientes opciones representa el principio fundamental de Kanban para mejorar la eficiencia?",
     "a": (
         "\n1 - Aumentar el trabajo en curso."
         "\n2 - Limitar el trabajo en curso (WIP)."
-        "\n3 - Eliminar el tablero visual"
-        "\n4 - Ignorar el flujo de trabajo"
+        "\n3 - Eliminar el tablero visual."
+        "\n4 - Ignorar el flujo de trabajo."
     ),
     "r": "2",
-    "m": "El principal principio de Kanban es limitar el trabajo en curso para evitar la congestión y"
+    "m": "El principio fundamental de Kanban es limitar el trabajo en curso para evitar la congestión y"
     "\nmejorar la velocidad de entrega.",
 }
 
 pregunta_38 = {
     "p": "¿Cuál de las siguientes opciones representa el significado de las tarjetas en un tablero"
-    "\nvisual Kanban?.",
+    "\nvisual Kanban?",
     "a": (
         "\n1 - Etapas del proceso.\n2 - Nombres de los equipos.\n3 - Código de colores.\n4 - Números de identificación."
     ),
@@ -125,7 +126,7 @@ pregunta_38 = {
 }
 
 pregunta_39 = {
-    "p": "¿Cuál de las siguientes es el objetivo de 'Stop Starting, Start Finishing' en Kanban?.",
+    "p": "¿Cuál de las siguientes opciones es el objetivo de 'Stop Starting, Start Finishing' en Kanban?",
     "a": (
         "\n1 - Priorizar nuevas tareas."
         "\n2 - Limitar el trabajo en curso."
@@ -137,8 +138,8 @@ pregunta_39 = {
 }
 
 pregunta_40 = {
-    "p": "¿Cuál de los siguientes es uno de los softwares populares para implementar Kanban que ofrece"
-    "\nfunciones avanzadas como análisis de flujo, informes y seguimiento del tiempo?.",
+    "p": "¿Cuál de las siguientes herramientas populares para implementar Kanban ofrece funciones avanzadas"
+    "\ncomo análisis de flujo, informes y seguimiento del tiempo?",
     "a": ("\n1 - Trello.\n2 - Asana.\n3 - Kanbanize.\n4 - Monday.com."),
     "r": "3",
     "m": "Kanbanize es conocido por ofrecer funciones avanzadas en la gestión Kanban, como análisis"

@@ -1,9 +1,9 @@
-from control_abierto import ControlAbierto
-from control_preguntas import ControlPreguntas
-from crud import Crud
+from app.control_abierto import ControlAbierto
+from app.control_preguntas import ControlPreguntas
+from app.crud import Crud
+from app.vista_abierta import VistaAbierta
+from app.vista_consola import VistaConsola
 from preguntas.listas import Lista
-from vista_abierta import VistaAbierta
-from vista_consola import VistaConsola
 
 
 def main():
@@ -35,9 +35,7 @@ def main():
             if tipo_cuestionario is None:
                 accion = "inicio"
             else:
-                cuestionario = control_abierto.generar_cuestionario(
-                    tipo_cuestionario
-                )
+                cuestionario = control_abierto.generar_cuestionario(tipo_cuestionario)
                 info = vista_abierta.pregunta(cuestionario)
                 crud.guardar_puntaje_json(info)
                 accion = vista_abierta.puntaje_total(info[2], info[3])

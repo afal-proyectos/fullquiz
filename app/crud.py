@@ -6,7 +6,7 @@ from datetime import datetime
 class Crud:
     def __init__(self):
         self.ruta_json = os.path.join(
-            os.path.dirname(os.path.abspath(__file__)), "info.json"
+            os.path.dirname(os.path.abspath(__file__)), "..", "info.json"
         )
 
     def _leer_json(self):

@@ -1,5 +1,5 @@
-from ia_evaluador import clave_configurada, evaluar_respuesta
-from vista_utils import Utilidades
+from app.ia_evaluador import clave_configurada, evaluar_respuesta
+from app.vista_utils import Utilidades
 
 
 class VistaAbierta:
@@ -12,20 +12,22 @@ class VistaAbierta:
 
     def preparacion(self):
         if not clave_configurada():
-            print(" ")
+            print()
             print("No se encontró la clave GEMINI_API_KEY en el archivo .env.")
             print("Crea un archivo .env en la raíz del proyecto con la línea:")
             print("GEMINI_API_KEY=tu_clave_aqui")
             self.utilidades.avanzar()
             return None
 
-        print(" ")
+        print()
         print("*" * 100)
         print("                    Cuestionario Abierto - Metodología Ágil")
         print("*" * 100)
         self.nombre = input("\nNombre: ").strip()
-        print("Elija el tipo de cuestionario abierto:")
-        print("1 - Corto : 6 Preguntas (1 por paquete)\n2 - Largo : 12 Preguntas (2 por paquete)")
+        print("Elige el tipo de cuestionario abierto:")
+        print(
+            "1 - Corto: 6 preguntas (1 por paquete)\n2 - Largo: 12 preguntas (2 por paquete)"
+        )
         self.tipo_cuestionario = self.utilidades.eleccion_doble()
 
         if self.tipo_cuestionario == "1":
@@ -43,9 +45,9 @@ class VistaAbierta:
         self.utilidades.esperar()
 
         for i in range(len(cues)):
-            print(" ")
+            print()
             print("=" * 100)
-            print(f"Pregunta número : {i + 1} ")
+            print(f"Pregunta número: {i + 1}")
             print("=" * 100)
             print(cues[i]["p"])
             print("-" * 100)
@@ -81,11 +83,11 @@ class VistaAbierta:
 
             pts = pts + puntaje
             print(f"\nTotal: {pts}/{len(cues) * 3}")
-            print(" ")
+            print()
             print("_" * 100)
-            print(" ")
+            print()
             self.utilidades.avanzar()
-            print(" ")
+            print()
             self.utilidades.esperar()
 
         nota = self.utilidades.calcular_notas(pts, len(cues) * 3)
@@ -94,13 +96,13 @@ class VistaAbierta:
     def puntaje_total(self, pts: int, nota: float):
         self.utilidades.esperar()
         self.utilidades.esperar()
-        print(f"\n¡Gracias por Jugar {self.nombre}!")
+        print(f"\n¡Gracias por jugar, {self.nombre}!")
         self.utilidades.esperar()
-        print("\nInforme de tu Desempeño:\n")
+        print("\nInforme de tu desempeño:\n")
         print(f"{'NOMBRE':<20} | {'PUNTOS':<10} | {'NOTA':>4}")
         print("-" * 50)
         print(f"{self.nombre:<20} | {pts:<10} | {nota:>4}")
-        print(" ")
+        print()
         print("¿Qué quieres hacer ahora?")
         print("1 - Volver al menú de inicio\n2 - Terminar el programa")
         op = self.utilidades.eleccion_doble()

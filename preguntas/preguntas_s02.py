@@ -17,8 +17,8 @@ def preguntas_sumativa_02() -> list[dict]:
 
 
 pregunta_11 = {
-    "p": "¿Cuál de los siguientes NO es un recurso clave que debe considerarse en la gestión de un proyecto"
-    "\nde Tecnologías de la Información (TI) al seleccionar una metodología ágil?",
+    "p": "¿Cuál de las siguientes opciones NO es un recurso clave que debe considerarse en la gestión de un"
+    "\nproyecto de Tecnologías de la Información (TI) al seleccionar una metodología ágil?",
     "a": (
         "\n1 - Roles y responsabilidades claramente definidos."
         "\n2 - Acceso a entornos de prueba y producción."
@@ -26,7 +26,7 @@ pregunta_11 = {
         "\n4 - Flexibilidad en el cronograma."
     ),
     "r": "3",
-    "m": "La resolución de la pantalla no es un recurso clave en la gestión de proyectos de TI. "
+    "m": "La resolución de la pantalla no es un recurso clave en la gestión de proyectos de TI."
     "\nLa flexibilidad en el cronograma y los roles bien definidos son aspectos importantes a considerar.",
 }
 
@@ -39,13 +39,13 @@ pregunta_12 = {
         "\n4 - Desglosar el trabajo en actividades específicas."
     ),
     "r": "3",
-    "m": "La secuencia de tareas de una carta Gantt siempre debe estar ordenada de forma lógica "
-    "\nsegún las tareas del desarrollo",
+    "m": "La secuencia de tareas de una carta Gantt siempre debe estar ordenada de forma lógica"
+    "\nsegún las tareas del desarrollo.",
 }
 
 pregunta_13 = {
-    "p": "¿Cuál de los siguientes NO es un aspecto relacionado con la gestión de recursos financieros en un"
-    "\nproyecto de TI?",
+    "p": "¿Cuál de las siguientes opciones NO es un aspecto relacionado con la gestión de recursos financieros"
+    "\nen un proyecto de TI?",
     "a": (
         "\n1 - Presupuesto asignado para el proyecto."
         "\n2 - Costos asociados con herramientas y licencias."
@@ -53,7 +53,7 @@ pregunta_13 = {
         "\n4 - Flexibilidad en el cronograma."
     ),
     "r": "3",
-    "m": "Las tarifas de consultoría de marketing no están directamente relacionadas con los recursos "
+    "m": "Las tarifas de consultoría de marketing no están directamente relacionadas con los recursos"
     "\nfinancieros específicos para un proyecto de TI.",
 }
 
@@ -64,10 +64,10 @@ pregunta_14 = {
         "\n1 - Para aumentar la complejidad del proyecto."
         "\n2 - Para ocultar información crítica."
         "\n3 - Para garantizar la confusión."
-        "\n4 - Para facilitar la comprensión y colaboración."
+        "\n4 - Para facilitar la comprensión y la colaboración."
     ),
     "r": "4",
-    "m": "La transparencia en la comunicación es clave para facilitar la comprensión y la colaboración "
+    "m": "La transparencia en la comunicación es clave para facilitar la comprensión y la colaboración"
     "\nentre el equipo y las partes interesadas.",
 }
 
@@ -80,12 +80,12 @@ pregunta_15 = {
         "\n4 - Evaluar la complejidad del proyecto."
     ),
     "r": "2",
-    "m": "Establecer la secuencia de tareas es un paso clave al organizar un proyecto de TI con una carta Gantt. "
+    "m": "Establecer la secuencia de tareas es un paso clave al organizar un proyecto de TI con una carta Gantt."
     "\nEsto implica definir el orden lógico en el que deben realizarse las tareas.",
 }
 
 pregunta_16 = {
-    "p": "¿ Cuál es uno de los roles clave del jefe de proyecto en la optimización de recursos?",
+    "p": "¿Cuál es uno de los roles clave del jefe de proyecto en la optimización de recursos?",
     "a": (
         "\n1 - Desarrollar software."
         "\n2 - Gestionar el presupuesto."
@@ -93,7 +93,7 @@ pregunta_16 = {
         "\n4 - Planificar estratégicamente."
     ),
     "r": "4",
-    "m": "El jefe de proyecto desempeña un papel crucial en la planificación estratégica para alinear "
+    "m": "El jefe de proyecto desempeña un papel crucial en la planificación estratégica para alinear"
     "\neficazmente los recursos con los objetivos del proyecto.",
 }
 
@@ -106,7 +106,7 @@ pregunta_17 = {
         "\n4 - Los servicios de TI se consideran funciones compartidas."
     ),
     "r": "2",
-    "m": "En una organización centralizada de TI, la gestión y toma de decisiones relacionadas con TI se "
+    "m": "En una organización centralizada de TI, la gestión y toma de decisiones relacionadas con TI se"
     "\nconcentran en una única unidad central.",
 }
 
@@ -116,7 +116,7 @@ pregunta_18 = {
         "\n1 - Centralizada.\n2 - Descentralizada.\n3 - Matricial.\n4 - Basada en proyectos."
     ),
     "r": "3",
-    "m": "a estructura matricial permite una mayor flexibilidad y colaboración entre diferentes áreas al "
+    "m": "La estructura matricial permite una mayor flexibilidad y colaboración entre diferentes áreas al"
     "\nasignar profesionales de TI tanto a equipos funcionales como a proyectos específicos.",
 }
 
@@ -129,7 +129,7 @@ pregunta_19 = {
         "\n4 - Proyectos específicos de corta duración."
     ),
     "r": "2",
-    "m": "na organización basada en servicios se centra en ofrecer servicios específicos de TI, cada uno "
+    "m": "Una organización basada en servicios se centra en ofrecer servicios específicos de TI, cada uno"
     "\ncon su propio equipo responsable de desarrollo, mantenimiento y mejora continua.",
 }
 
@@ -139,10 +139,10 @@ pregunta_20 = {
     "a": (
         "\n1 - Sistema de apoyo a la toma de decisiones."
         "\n2 - Sistema de información de gestión."
-        "\n3 - Sistema de procesamiento de transacciones"
-        "\n4 - Sistema de información ejecutiva"
+        "\n3 - Sistema de procesamiento de transacciones."
+        "\n4 - Sistema de información ejecutiva."
     ),
     "r": "4",
-    "m": "Los sistemas de información ejecutiva proporcionan un acceso rápido a información interna y "
+    "m": "Los sistemas de información ejecutiva proporcionan un acceso rápido a información interna y"
     "\nexterna, presentada a menudo en formato gráfico.",
 }

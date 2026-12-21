@@ -15,8 +15,8 @@ def preguntas_sumativa_05() -> list[dict]:
 
 
 pregunta_41 = {
-    "p": "En la etapa de entregables iniciales de un proyecto de software. ¿Cuál de las siguientes opciones"
-    "\ndescribe correctamente la actividad relacionada con la definición de objetivos y alcance?.",
+    "p": "En la etapa de entregables iniciales de un proyecto de software, ¿cuál de las siguientes opciones"
+    "\ndescribe correctamente la actividad relacionada con la definición de objetivos y alcance?",
     "a": (
         "\n1 - Identificar y comprender claramente los objetivos del proyecto."
         "\n2 - Establecer los límites del proyecto, definir las funciones y características clave del software."
@@ -30,7 +30,7 @@ pregunta_41 = {
 }
 
 pregunta_42 = {
-    "p": "En la etapa de entregables iniciales de un proyecto de software. ¿Cuál de los siguientes enunciados"
+    "p": "En la etapa de entregables iniciales de un proyecto de software, ¿cuál de los siguientes enunciados"
     "\nes esencial respecto a la estimación de tiempos y recursos?",
     "a": (
         "\n1 - Dividir el proyecto en tareas más pequeñas y manejables."
@@ -44,7 +44,7 @@ pregunta_42 = {
 }
 
 pregunta_43 = {
-    "p": "En proyectos de TI. ¿Cuál de los siguientes enunciados es uno de los beneficios de la estructura"
+    "p": "En proyectos de TI, ¿cuál de los siguientes enunciados es uno de los beneficios de la estructura"
     "\nde desglose de trabajo (EDT)?",
     "a": (
         "\n1 - Claridad y comprensión de las tareas y sus interrelaciones."
@@ -76,7 +76,7 @@ pregunta_44 = {
 
 
 pregunta_46 = {
-    "p": "En la metodología Scrum. ¿Cuál de los siguientes enunciados se relaciona con el objetivo principal"
+    "p": "En la metodología Scrum, ¿cuál de los siguientes enunciados se relaciona con el objetivo principal"
     "\nde la Revisión de Sprint?",
     "a": (
         "\n1 - Establecer los objetivos para el próximo Sprint y planificar las tareas necesarias."
@@ -89,48 +89,48 @@ pregunta_46 = {
 }
 
 pregunta_47 = {
-    "p": "El equipo Scrum se encuentra reunido por 1 hora 45 minutos para revisar y adaptar el proceso de trabajo"
-    "\ndel equipo en búsqueda de la eficiencia y colaboración, que los ha desafiado en el Proyecto de"
-    "\ndesarrollo de una aplicación de inventario para una PYME. Determina - ¿En qué tipo de Reunión de"
+    "p": "El equipo Scrum se encuentra reunido durante 1 hora y 45 minutos para revisar y adaptar el proceso de"
+    "\ntrabajo del equipo en busca de la eficiencia y la colaboración que los ha desafiado en el proyecto de"
+    "\ndesarrollo de una aplicación de inventario para una PYME. Determina: ¿en qué tipo de reunión de"
     "\ntrabajo están los participantes?",
     "a": (
-        "\n1 - Reunión planificación de sprint."
+        "\n1 - Reunión de planificación de sprint."
         "\n2 - Reunión diaria."
         "\n3 - Retrospectiva de sprint."
         "\n4 - Revisión de sprint."
     ),
     "r": "3",
-    "m": "La Retrospectiva de sprint, se centra en la mejora continua del proceso.",
+    "m": "La retrospectiva de sprint se centra en la mejora continua del proceso.",
 }
 
 pregunta_48 = {
     "p": "Iniciando el proyecto de desarrollo de una aplicación móvil para una empresa de locomoción colectiva, el"
-    "\nequipo Scrum se reúne a planear los lineamientos para organizar sus Reuniones diarias. ¿Cuál de las"
+    "\nequipo Scrum se reúne para planear los lineamientos de sus reuniones diarias. ¿Cuál de las"
     "\nsiguientes recomendaciones sería una buena práctica a incorporar en este contexto?",
     "a": (
         "\n1 - Reunirse al menos 1 hora diaria, abordando las situaciones de dificultad diaria."
         "\n2 - Reunirse 15 minutos diarios, abordando lo actual y situaciones de dificultad."
         "\n3 - Reunirse 2 horas cada 15 días, abordando el trabajo completado durante el sprint."
-        "\n4 - Las reuniones diarias mejor evitarlas porque limita el tiempo de trabajo de cada miembro del equipo Scrum."
+        "\n4 - Es mejor evitar las reuniones diarias porque limitan el tiempo de trabajo de cada miembro del equipo Scrum."
     ),
     "r": "2",
-    "m": "La Reunión diaria se limita a 15 minutos para mantenerla breve y enfocada, se centra en mantener"
+    "m": "La reunión diaria se limita a 15 minutos para mantenerla breve y enfocada; se centra en mantener"
     "\nal equipo informado sobre el progreso y superar obstáculos diarios.",
 }
 
 pregunta_49 = {
-    "p": "En una empresa de TI, requieren actualizar el Protocolo de buenas prácticas que permita guiar la"
-    "\nimplementación de Reuniones de marco Scrum. ¿Cuál de los siguientes consejos consideras"
-    "\ndebiera estar excluido de este Protocolo?",
+    "p": "En una empresa de TI, requieren actualizar el protocolo de buenas prácticas para guiar la"
+    "\nimplementación de las reuniones de Scrum. ¿Cuál de los siguientes consejos consideras que debería"
+    "\nestar excluido de este protocolo?",
     "a": (
-        "\n1 - El equipo se reunirá los miércoles de cada quincena y abordará sólo temas urgentes o muy relevantes."
-        "\n2 - En las reuniones sólo los miembros con rol principal podrán brindar soluciones a los problemas planteados."
+        "\n1 - El equipo se reunirá los miércoles de cada quincena y abordará solo temas urgentes o muy relevantes."
+        "\n2 - En las reuniones solo los miembros con rol principal podrán brindar soluciones a los problemas planteados."
         "\n3 - En cada reunión, todos los miembros tendrán la oportunidad de compartir sus progresos y sus dificultades."
-        "\n4 - En reunión de revisión del Sprint, se destacarán los logros alcanzados por el equipo."
+        "\n4 - En la reunión de revisión del Sprint se destacarán los logros alcanzados por el equipo."
     ),
     "r": "2",
-    "m": "Se considera una mala práctica - En las reuniones sólo los miembros con rol principal podrán brindar"
-    "\nsoluciones a los problemas planteados, - dado que un buen consejo es fomentar la participación"
+    "m": "Se considera una mala práctica que en las reuniones solo los miembros con rol principal puedan brindar"
+    "\nsoluciones a los problemas planteados, dado que un buen consejo es fomentar la participación"
     "\nactiva, asegurando que todos los miembros del equipo tengan la oportunidad de compartir sus"
     "\nactualizaciones y expresar sus preocupaciones.",
 }

@@ -5,7 +5,7 @@ import time
 import requests
 from dotenv import load_dotenv
 
-RUTA_ENV = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env")
+RUTA_ENV = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".env")
 load_dotenv(RUTA_ENV)
 
 ESQUEMA = {

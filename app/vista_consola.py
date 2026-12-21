@@ -1,4 +1,4 @@
-from vista_utils import Utilidades
+from app.vista_utils import Utilidades
 
 
 class VistaConsola:
@@ -11,13 +11,13 @@ class VistaConsola:
 
     def inicio(self):
         self.utilidades.avanzar()
-        print(" ")
-        print("Hola ¿Qué quieres Hacer? ")
-        print("1 - Estudiar \n2 - Ver Tus puntuaciones\n\n0 - Cerrar el programa")
+        print()
+        print("Hola, ¿qué quieres hacer?")
+        print("1 - Estudiar\n2 - Ver tus puntuaciones\n\n0 - Cerrar el programa")
         op = self.utilidades.eleccion_triple()
         self.utilidades.esperar()
         if op == "1":
-            print("¡Animo!")
+            print("¡Ánimo!")
             return "estudiar"
         elif op == "2":
             return "puntajes"
@@ -26,7 +26,7 @@ class VistaConsola:
 
     def ver_puntajes(self, datos):
         corto, largo, abierto_corto, abierto_largo = datos
-        print(" ")
+        print()
         self.utilidades.esperar()
         hay_datos = False
 
@@ -56,7 +56,7 @@ class VistaConsola:
         if not hay_datos:
             print("No hay puntuaciones registradas todavía.")
 
-        print(" ")
+        print()
         print("¿Qué quieres hacer ahora?")
         print("1 - Realizar un cuestionario\n2 - Volver al menú de inicio")
         op = self.utilidades.eleccion_doble()
@@ -66,7 +66,7 @@ class VistaConsola:
             return "inicio"
 
     def menu_estudiar(self):
-        print(" ")
+        print()
         self.utilidades.esperar()
         print("¿Qué tipo de cuestionario quieres realizar?")
         print("1 - Cuestionario de alternativas\n2 - Cuestionario abierto")
@@ -78,13 +78,13 @@ class VistaConsola:
             return "abierto"
 
     def preparacion(self):
-        print(" ")
+        print()
         print("*" * 100)
         print("                    Cuestionario de Estudio - Metodología Ágil")
         print("*" * 100)
         self.nombre = input("\nNombre: ").strip()
-        print("Elija el tipo de cuestionario:")
-        print("1 - Corto : 13 Preguntas\n2 - Largo : 26 Preguntas")
+        print("Elige el tipo de cuestionario:")
+        print("1 - Corto: 13 preguntas\n2 - Largo: 26 preguntas")
         self.tipo_cuestionario = self.utilidades.eleccion_doble()
 
         return self.tipo_cuestionario
@@ -98,9 +98,9 @@ class VistaConsola:
         self.utilidades.esperar()
         self.utilidades.esperar()
         for i in range(len(cues)):
-            print(" ")
+            print()
             print("=" * 100)
-            print(f"Pregunta número : {i + 1} ")
+            print(f"Pregunta número: {i + 1}")
             print("=" * 100)
             print(cues[i]["p"])
             print(cues[i]["a"])
@@ -115,7 +115,7 @@ class VistaConsola:
                 print("\n::::::::::::::::::::     ERROR :(     ::::::::::::::::::::")
                 bien = False
             self.utilidades.esperar()
-            print(f"\nAlternativa Correcta: {cues[i]['r']}")
+            print(f"\nAlternativa correcta: {cues[i]['r']}")
             print(f"{cues[i]['m']}")
             self.utilidades.esperar()
             self.utilidades.esperar()
@@ -124,12 +124,12 @@ class VistaConsola:
                 pts = pts + 1
             else:
                 print("\nPuntaje: 0")
-            print(f"Total:{pts}")
-            print(" ")
+            print(f"Total: {pts}")
+            print()
             print("_" * 100)
-            print(" ")
+            print()
             self.utilidades.avanzar()
-            print(" ")
+            print()
             self.utilidades.esperar()
 
         nota = self.utilidades.calcular_notas(pts, len(cues))
@@ -138,13 +138,13 @@ class VistaConsola:
     def puntaje_total(self, pts: int, nota: float):
         self.utilidades.esperar()
         self.utilidades.esperar()
-        print(f"\n¡Gracias por Jugar {self.nombre}!")
+        print(f"\n¡Gracias por jugar, {self.nombre}!")
         self.utilidades.esperar()
-        print("\nInforme de tu Desempeño:\n")
+        print("\nInforme de tu desempeño:\n")
         print(f"{'NOMBRE':<20} | {'PUNTOS':<10} | {'NOTA':>4}")
         print("-" * 50)
         print(f"{self.nombre:<20} | {pts:<10} | {nota:>4}")
-        print(" ")
+        print()
         print("¿Qué quieres hacer ahora?")
         print("1 - Volver al menú de inicio\n2 - Terminar el programa")
         op = self.utilidades.eleccion_doble()

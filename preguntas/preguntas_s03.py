@@ -61,10 +61,10 @@ pregunta_24 = {
         "\n1 - Entrega completa al final del proyecto."
         "\n2 - Entrega parcial en cada Sprint."
         "\n3 - Entrega solo al final del Sprint."
-        "\n4 - Entrega solo al final del Sprint."
+        "\n4 - Sin entregas hasta la aprobación final del cliente."
     ),
     "r": "2",
-    "m": "Scrum sigue un enfoque incremental, entregando funcionalidades operativas al "
+    "m": "Scrum sigue un enfoque incremental, entregando funcionalidades operativas al"
     "\nfinal de cada Sprint.",
 }
 
@@ -77,15 +77,15 @@ pregunta_25 = {
         "\n4 - Limitar la participación del cliente."
     ),
     "r": "3",
-    "m": "La colaboración constante asegura que el equipo Scrum y el Product Owner estén "
+    "m": "La colaboración constante asegura que el equipo Scrum y el Product Owner estén"
     "\nalineados con las expectativas del cliente.",
 }
 
 pregunta_26 = {
     "p": "En una empresa de desarrollo de aplicaciones móviles, están aplicando Scrum para"
-    "\ncrear una nueva aplicación de mensajería. El Gerente de producto de la empresa representa"
+    "\ncrear una nueva aplicación de mensajería. El gerente de producto de la empresa representa"
     "\nlos intereses del cliente y del negocio, ¿cuál sería el rol específico en Scrum según"
-    "\nesponsabilidad contextualizada?",
+    "\nel contexto planteado?",
     "a": (
         "\n1 - Scrum Master."
         "\n2 - Equipo de Desarrollo."
@@ -93,23 +93,23 @@ pregunta_26 = {
         "\n4 - Stakeholders."
     ),
     "r": "3",
-    "m": "l Product Owner es el responsable de representar las necesidades y expectativas del cliente, "
+    "m": "El Product Owner es el responsable de representar las necesidades y expectativas del cliente,"
     "\ndefinir funcionalidades y priorizar el backlog del producto.",
 }
 
 pregunta_27 = {
-    "p": "En un proyecto TI, en una reunión diaria de stand-up, el Scrum Master se entera de un problema"
+    "p": "En un proyecto de TI, en una reunión diaria de stand-up, el Scrum Master se entera de un problema"
     "\ntécnico importante que impide a su equipo avanzar en el trabajo. Reúne a su equipo para comprender"
-    "\nmejor el problema y aplica soluciones continuando así, con el trabajo. ¿Qué función específica de"
-    "\nScrum se relaciona al contexto planteado?",
+    "\nmejor el problema y aplica soluciones, continuando así con el trabajo. ¿Qué función específica de"
+    "\nScrum se relaciona con el contexto planteado?",
     "a": (
-        "\n1 - Protección del Equipo."
+        "\n1 - Protección del equipo."
         "\n2 - Coaching."
         "\n3 - Facilitador del proceso."
         "\n4 - Eliminación de obstáculos."
     ),
     "r": "4",
-    "m": "El Scrum Master tiene como función principal eliminar obstáculos que puedan afectar la productividad "
+    "m": "El Scrum Master tiene como función principal eliminar obstáculos que puedan afectar la productividad"
     "\ndel equipo.",
 }
 
@@ -127,7 +127,7 @@ pregunta_28 = {
 }
 
 pregunta_29 = {
-    "p": "En un Proyecto de desarrollo de una aplicación web, se adopta Scrum. ¿Cuál es uno"
+    "p": "En un proyecto de desarrollo de una aplicación web, se adopta Scrum. ¿Cuál es uno"
     "\nde los principios clave de los Sprints que debería ser considerado por el equipo de"
     "\ndesarrollo en este contexto?",
     "a": (
@@ -141,15 +141,15 @@ pregunta_29 = {
 }
 
 pregunta_30 = {
-    "p": "En una empresa que trabajan en un proyecto de desarrollo de una aplicación de"
+    "p": "En una empresa que trabaja en un proyecto de desarrollo de una aplicación de"
     "\ncomercio electrónico, aplicando Scrum, ¿qué se esperaría al final de cada Sprint?",
     "a": (
         "\n1 - Cambios en los objetivos."
         "\n2 - Reuniones informales."
-        "\n3 - Incremento potencialmente entregable"
-        "\n4 - Flexibilidad durante el Sprint"
+        "\n3 - Incremento potencialmente entregable."
+        "\n4 - Flexibilidad durante el Sprint."
     ),
     "r": "3",
-    "m": "Al final de cada sprint, se espera un incremento potencialmente entregable "
+    "m": "Al final de cada sprint, se espera un incremento potencialmente entregable"
     "\ndel producto en Scrum.",
 }
